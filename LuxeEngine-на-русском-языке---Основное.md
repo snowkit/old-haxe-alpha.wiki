@@ -39,5 +39,3 @@ var player = new Sprite({
 Шаблон здесь [snowkit-fd](https://github.com/Chman/Snowkit-FD), и здесь [ссылка на скачивание](https://github.com/Chman/Snowkit-FD/blob/master/SnowkitTemplate.fdz?raw=true)
 
 ![](http://luxeengine.com/docs/images/plugins/fd.png)
-
-(https://github.com/Chman/Snowkit-FD/blob/master/SnowkitTemplate.fdz?raw=true).
