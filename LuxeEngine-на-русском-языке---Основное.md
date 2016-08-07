@@ -4,6 +4,8 @@
 
 Luxe создан на основе **[snow](https://github.com/underscorediscovery/snow)** и использует **[flow](https://github.com/underscorediscovery/flow)** для удобной настройки компиляции. Вы программируете только на Haxe и выпускаете игры на все доступные платформы.
 
+![](http://luxeengine.com/docs/images/haxe.png)
+
 ## Рассмотрим пример
 Создание Sprite:
 
@@ -22,6 +24,13 @@ var player = new Sprite({
 
 Вы также можете присоединиться к [чату](http://snowkit.org/chat) для общения и помощи.
 
+## Alpha
+Пожалуйста, прочтите
+
+Luxe в настоящее время разрабатывается в альфе стадии. Это означает, что могут присутствовать ошибки, нестыковки, а также возможные незначительные изменения API. Однако Alpha по-прежнему считается достаточно стабильной и в настоящее время используется несколькими инструментами и играми.
+
+Присоединяйся к разработке и тестам движка выше.
+
 # Поддержка редакторов кода
 
 Везде, где возможно, присутствует поддержка Luxe.
@@ -39,3 +48,54 @@ var player = new Sprite({
 Шаблон здесь [snowkit-fd](https://github.com/Chman/Snowkit-FD), и здесь [ссылка на скачивание](https://github.com/Chman/Snowkit-FD/blob/master/SnowkitTemplate.fdz?raw=true)
 
 ![](http://luxeengine.com/docs/images/plugins/fd.png)
+
+# Преимущества
+Обратите внимание, есть особенности, которые не перечислены,
+ожидающие быть помечены на roadmap.
+
+Данные особенности могут выдавать не то, что вы ожидали.
+
+_design_ : Краткие сведения о системе и ее содержании.
+_guide_ : Пользовательские гайды, которые раскрывают особенности подробней.
+
+## **Краткий перечень и цели:**
+
+* Открытость - Свободный код и бесплатность, которое распространяется под MIT license.
+* Доступность - Достаточно низкий порог вхождения, легкий для использования API.
+* Быстрота - Подходит как и для jam-игр, так и для серьезных проектов, как таковых.
+* Документация - Сосредоточенность на документировании с высокими стандартами.
+* Аудио - OpenAL/HowlerJS.
+* Рендеринг - WebGL API, одинаковый код на разных платформах.
+* Портативный - Написан для портирования, поддерживать новые платформы намного легче.
+* Ввод - Низкий уровень, быстрота, базируется на событиях: высокий уровень API для Геймпадов, Сенсорных экранов, Клавиш и Мыши.
+
+# Игры, разработанные на luxe
+То есть разработанные или разрабатывающиеся
+
+## **The Westport Independent**
+[Новости](https://twitter.com/0010_Games)
+
+[Домашняя страница](http://www.doublezeroonezero.com/westport.html)
+
+![](http://luxeengine.com/docs/images/games/wpi/wpi_logo.png)
+
+## **-Heavier than Air-**
+[Лог разработки](http://forums.tigsource.com/index.php?topic=47030.0)
+
+[Страница игры](http://snowkit.org/2015/01/21/heavier-than-air-wip/)
+
+![Heavier than Air](http://luxeengine.com/docs/images/games/hta/1.png)
+
+## **SOIL**
+[Новости](http://soil.sudsdev.net/)
+
+[Твиттер](https://twitter.com/JustSuds)
+
+![SOIL](http://luxeengine.com/docs/images/games/soil/soil_ingame.png)
+
+## **Operator Overload**
+[Новости](https://twitter.com/bennpowell)
+
+[Страница игры](http://snowkit.org/2016/02/25/luxe-alpha-3-0-bennpowell/)
+
+![Operator Overload](http://luxeengine.com/docs/images/games/eq/eq_menu.png)
