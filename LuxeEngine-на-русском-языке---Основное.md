@@ -33,7 +33,7 @@ Luxe в настоящее время разрабатывается в альф
 
 # Документация
 ## [Посмотреть документацию по установке](https://github.com/underscorediscovery/luxe/wiki/LuxeEngine-на-русском-языке---Установка)
-## [Посмотреть документация по luxe](https://github.com/underscorediscovery/luxe/wiki/LuxeEngine-на-русском-языке-Пользовательские Гайды)
+## [Посмотреть документацию по luxe](https://github.com/underscorediscovery/luxe/wiki/LuxeEngine-на-русском-языке-Пользовательские Гайды)
 # Поддержка редакторов кода
 Везде, где возможно, присутствует поддержка Luxe.
 
