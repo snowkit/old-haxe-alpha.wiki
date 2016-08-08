@@ -31,8 +31,11 @@ Luxe в настоящее время разрабатывается в альф
 
 Присоединяйся к разработке и тестам движка выше.
 
-# Поддержка редакторов кода
+# Документация
+## [Посмотреть документацию по установке](https://github.com/underscorediscovery/luxe/wiki/LuxeEngine-на-русском-языке---Установка)
+## [Посмотреть документация по luxe](http://luxeengine.com/docs/guide.html) (Пока что на английском языке)
 
+# Поддержка редакторов кода
 Везде, где возможно, присутствует поддержка Luxe.
 
 **[Sublime Text](https://underscorediscovery.github.io/flow/guide/sublimetext.html) (mac/windows/linux)**
